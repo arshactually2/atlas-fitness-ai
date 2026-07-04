@@ -1,0 +1,271 @@
+{
+  "project": {
+    "name": "Project Atlas",
+    "description": "An AI-first conversational fitness coach that users talk to naturally instead of manually logging nutrition and workouts.",
+    "vision": "Become the operating system for personal fitness by combining AI memory, multimodal input, structured health data, and proactive coaching."
+  },
+
+  "core_philosophy": {
+    "mission": "Reduce the friction of health tracking to almost zero.",
+    "problem": [
+      "Users abandon calorie tracking because manual logging is tedious.",
+      "Existing apps require too many taps, searches and repetitive actions.",
+      "People want coaching, not spreadsheets."
+    ],
+    "solution": [
+      "Conversation-first interface.",
+      "Persistent AI memory.",
+      "Multimodal logging.",
+      "Structured fitness data.",
+      "Proactive coaching."
+    ]
+  },
+
+  "target_users": {
+    "primary": [
+      "Gym enthusiasts",
+      "People currently using MyFitnessPal",
+      "Users of ChatGPT for nutrition",
+      "Fitness enthusiasts wanting long-term coaching",
+      "People cutting, bulking or recomping"
+    ],
+    "secondary": [
+      "General health users",
+      "Beginners",
+      "Endurance athletes"
+    ]
+  },
+
+  "competitive_landscape": {
+    "MyFitnessPal": {
+      "strength": "Largest nutrition database",
+      "weakness": "Too much manual input"
+    },
+    "Cal AI": {
+      "strength": "Photo-first calorie logging",
+      "weakness": "Mostly focuses on food recognition"
+    },
+    "Bevel": {
+      "strength": "Excellent wearable integration and recovery insights",
+      "weakness": "Dashboard-first instead of conversation-first"
+    },
+    "Fitbod": {
+      "strength": "Workout programming",
+      "weakness": "Limited conversational coaching"
+    },
+    "ChatGPT": {
+      "strength": "Excellent reasoning and voice",
+      "weakness": "Not a structured fitness platform with persistent health workflows"
+    }
+  },
+
+  "product_principles": [
+    "Conversation before forms.",
+    "Memory before databases.",
+    "Automation before manual entry.",
+    "Coach before tracker.",
+    "Personalization over generic advice.",
+    "Simple UX over feature overload."
+  ],
+
+  "multimodal_inputs": {
+    "voice": true,
+    "text": true,
+    "camera": true,
+    "barcode": true,
+    "nutrition_label_upload": true,
+    "progress_photos": true
+  },
+
+  "conversation_examples": [
+    {
+      "user": "Had 250 grams of Skyr and 80 grams of oats.",
+      "assistant": "Logged. Protein is now 42g."
+    },
+    {
+      "user": "Same breakfast as yesterday.",
+      "assistant": "Logged."
+    },
+    {
+      "user": "Bench 80 for 8, 80 for 7, 75 for 10.",
+      "assistant": "Workout saved. Increase to 82.5kg next week."
+    },
+    {
+      "assistant": "You're 35g short on protein today."
+    }
+  ],
+
+  "core_features": {
+    "onboarding": [
+      "Conversational onboarding",
+      "Goals",
+      "Weight",
+      "Height",
+      "Age",
+      "Measurements",
+      "Activity level",
+      "Training experience",
+      "Diet preferences",
+      "Preferred foods",
+      "Supplements"
+    ],
+    "nutrition": [
+      "Voice meal logging",
+      "Photo meal logging",
+      "Barcode scanning",
+      "Text logging",
+      "Nutrition label upload",
+      "Daily macro tracking",
+      "Calories",
+      "Protein",
+      "Carbs",
+      "Fat"
+    ],
+    "workouts": [
+      "Voice workout logging",
+      "Progressive overload tracking",
+      "Workout history",
+      "Exercise memory"
+    ],
+    "health": [
+      "Weight tracking",
+      "Measurements",
+      "Sleep",
+      "Recovery",
+      "Hydration",
+      "Progress photos"
+    ],
+    "coach": [
+      "Daily coaching",
+      "Weekly review",
+      "Adaptive calorie adjustments",
+      "Bulk/Cut planning",
+      "Meal recommendations",
+      "Workout feedback"
+    ]
+  },
+
+  "memory_system": {
+    "stores": [
+      "Favourite foods",
+      "Frequently eaten meals",
+      "Workout split",
+      "Supplements",
+      "Goals",
+      "Training history",
+      "Measurements",
+      "Bodyweight history",
+      "Progress photos"
+    ],
+    "examples": [
+      "Same breakfast.",
+      "Usual protein shake.",
+      "Leg day meal."
+    ]
+  },
+
+  "wearables": {
+    "phase_1": [
+      "Apple Health"
+    ],
+    "phase_2": [
+      "Apple Watch",
+      "Garmin",
+      "Polar",
+      "Amazfit",
+      "Oura"
+    ]
+  },
+
+  "mvp": {
+    "must_have": [
+      "Conversational onboarding",
+      "Voice meal logging",
+      "Voice workout logging",
+      "Text logging",
+      "Photo logging",
+      "Daily dashboard",
+      "Persistent AI memory",
+      "Daily AI feedback"
+    ],
+    "not_now": [
+      "Meal plans",
+      "Recipes",
+      "Social feed",
+      "Community",
+      "Challenges",
+      "Marketplace"
+    ]
+  },
+
+  "tech_stack": {
+    "mobile": "React Native + Expo + TypeScript",
+    "backend": "Supabase",
+    "database": "Postgres",
+    "authentication": "Supabase Auth",
+    "storage": "Supabase Storage",
+    "payments": "RevenueCat",
+    "analytics": "PostHog",
+    "crash_reporting": "Sentry",
+    "testing": [
+      "Jest",
+      "React Native Testing Library",
+      "Detox"
+    ],
+    "deployment": [
+      "EAS Build",
+      "TestFlight",
+      "Google Play"
+    ]
+  },
+
+  "ai": {
+    "provider": "OpenAI",
+    "uses": [
+      "Speech-to-text",
+      "Voice conversation",
+      "Meal parsing",
+      "Workout parsing",
+      "Nutrition label extraction",
+      "Image understanding",
+      "Daily summaries",
+      "Weekly coaching",
+      "Personalized recommendations"
+    ]
+  },
+
+  "architecture": {
+    "client": "React Native",
+    "database": "Supabase",
+    "ai": "OpenAI",
+    "principle": "The LLM is not the source of truth. Structured data stored in Postgres is the source of truth."
+  },
+
+  "design_language": {
+    "style": "Apple-quality",
+    "keywords": [
+      "Minimal",
+      "Premium",
+      "Conversational",
+      "Fast",
+      "Beautiful",
+      "Accessible"
+    ]
+  },
+
+  "north_star_metric": "Daily active users completing conversational check-ins",
+
+  "success_metrics": [
+    "30-day retention",
+    "Average logging time under 10 seconds",
+    "Voice usage percentage",
+    "Daily check-in completion",
+    "Subscription conversion"
+  ],
+
+  "long_term_vision": {
+    "identity": "The AI Fitness Operating System",
+    "positioning": "Not a calorie tracker. Not a chatbot. A coach that remembers everything.",
+    "goal": "Users should feel like they are talking to a real coach who continuously learns from every interaction."
+  }
+}

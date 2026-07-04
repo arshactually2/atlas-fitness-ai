@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Atlas Fitness AI",
+    "slug": "arshnoor-singh",
+    "scheme": "atlasfitnessai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Atlas uses your microphone so you can log meals and workouts by voice.",
+        "NSPhotoLibraryUsageDescription": "Atlas uses your photo library so you can upload food images and nutrition labels.",
+        "NSCameraUsageDescription": "Atlas uses your camera so you can capture food images and nutrition labels."
+      },
+      "bundleIdentifier": "com.arshactually2.arshnoor-singh"
+    },
+    "android": {
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-av",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b90ed381-35a9-4f8c-b402-ff93b26d5b1b"
+      }
+    },
+    "owner": "arshactually2s-team"
+  }
+}
